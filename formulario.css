@@ -1,5 +1,5 @@
 
-/* CONFIGURAÇÕES GERAIS */
+
 * {
     margin: 0;
     padding: 0;
@@ -17,7 +17,7 @@ body {
     padding: 15px;
 }
 
-/* CONTAINER PRINCIPAL */
+
 main {
     width: 100%;
     max-width: 1100px;
@@ -28,7 +28,7 @@ main {
     overflow: hidden;
 }
 
-/* LADO DO FORMULÁRIO */
+
 main section {
     padding: 55px 60px;
     background-color: #ffffff;
@@ -48,7 +48,7 @@ section > p {
     margin-bottom: 35px;
 }
 
-/* INFORMAÇÕES DO PARTICIPANTE */
+
 fieldset {
     border: none;
 }
@@ -71,7 +71,7 @@ label {
     margin-bottom: 8px;
 }
 
-/* CAMPOS */
+
 input:not([type="checkbox"]),
 select {
     width: 100%;
@@ -91,12 +91,12 @@ select:focus {
     border-color: #263ba8;
 }
 
-/* CAMPO INVÁLIDO */
+
 input:invalid:not(:placeholder-shown) {
     border-color: #d93838;
 }
 
-/* CHECKBOX E TERMOS */
+
 form > p:last-of-type {
     display: flex;
     align-items: flex-start;
@@ -121,7 +121,7 @@ a {
     text-decoration: none;
 }
 
-/* BOTÕES */
+
 button {
     padding: 12px 22px;
     border-radius: 7px;
@@ -147,7 +147,7 @@ button:hover {
     opacity: 0.85;
 }
 
-/* ALINHAMENTO DOS BOTÕES */
+
 form > p:last-of-type {
     align-items: center;
 }
@@ -156,7 +156,6 @@ form button {
     margin-right: 10px;
 }
 
-/* PAINEL DIREITO */
 aside {
     background-color: #2539a8;
     min-height: 850px;
@@ -168,7 +167,7 @@ aside {
     padding: 35px;
 }
 
-/* ILUSTRAÇÃO */
+
 aside img {
     width: 100%;
     max-width: 440px;
@@ -177,7 +176,7 @@ aside img {
     margin-bottom: 45px;
 }
 
-/* IDENTIFICAÇÃO TRILHAS */
+
 aside p {
     color: #ffffff;
     font-size: 19px;
@@ -185,7 +184,7 @@ aside p {
     letter-spacing: 1px;
 }
 
-/* RESPONSIVIDADE */
+
 @media (max-width: 768px) {
     body {
         padding: 0;
