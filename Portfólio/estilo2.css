@@ -1,0 +1,87 @@
+body {
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    color: #f0f0e8;
+
+    background-image: url("fundoazul.jpg");
+    background-size: cover;
+    background-position: center;
+    
+    background-attachment: fixed;
+}
+
+
+.area-projetos {
+    width: 90%;
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 25px;
+    background: #090038;
+    border: 2px solid #0d0244;
+    box-shadow: 5px 5px 0 #0a100c;
+    text-align: center;
+}
+
+.area-projetos h2 {
+    font-family: 'Press Start 2P', monospace;
+    color: #09d6ff;
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+.lista-projetos {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.projeto-card {
+    padding: 22px;
+    background: #1100ff;
+    border: 3px solid #8b6747;
+    border-top: 7px solid #1c0551;
+    box-shadow: 4px 4px 0 #101810;
+}
+
+.projeto-card h3 {
+    color: white;
+    margin-bottom: 15px;
+}
+
+.projeto-card p {
+    color: #d2dbd1;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.projeto-card a,
+.botao-voltar {
+    display: inline-block;
+    padding: 11px 18px;
+    background: #1a014b;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border: 2px solid #74ef7e;
+    transition: 0.2s;
+}
+
+.projeto-card a:hover,
+.botao-voltar:hover {
+    background: #344ded;
+    transform: translateY(-3px);
+}
+
+.botao-voltar {
+    margin-top: 30px;
+}
+
+@media (max-width: 480px) {
+    .area-projetos {
+        padding: 15px;
+    }
+
+    .projeto-card {
+        padding: 16px;
+    }
+}
